@@ -9,7 +9,7 @@
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
                     Text="调整了VaneTrifles功能：启用经验瓶、锉刀、指北针、史莱姆桶、抹刀、镰刀、背包等实用物品" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
-                    Text="移除了传送卷轴、强化鞘翅等作弊类物品，关闭头颅仓库与铁砧无成本限制" />
+                    Text="移除了传送卷轴等作弊类物品，关闭头颅仓库与铁砧无成本限制" />
                 <TextBlock TextWrapping="Wrap" Margin="0,0,0,4"
                     Text="修正了插件语言文件的英文翻译与服务器专属表述" />
             </StackPanel>
